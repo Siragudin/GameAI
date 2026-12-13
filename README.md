@@ -2,10 +2,10 @@
 
 **A lightweight, deterministic-first C++ engine for NPC conversations, memory, rumors, and decisions powered by local LLMs.**
 
-[![License: MIT](https://shields.io)](LICENSE)
-[![C++17](https://shields.io)]()
-[![API: Pure C](https://shields.io)]()
-[![Status: In Development](https://shields.io)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)]()
+[![API: Pure C](https://img.shields.io/badge/API-Pure%20C-lightgrey.svg)]()
+[![Status: In Development](https://img.shields.io/badge/Status-In%20Development-orange.svg)]()
 
 ---
 
