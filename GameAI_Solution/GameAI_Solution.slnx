@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../Chelopark/Chelopark.vcxproj" Id="0100830f-f573-4c16-af4a-f0790511b320">
+    <BuildDependency Project="GameAI/GameAI.vcxproj" />
+  </Project>
+  <Project Path="GameAI/GameAI.vcxproj" Id="e17116c0-61d8-44fb-aa04-ed1ae1d2398b" />
+  <Project Path="GameAI_Solution.vcxproj" Id="982fd2f9-a0b5-4202-a27a-c8f5ccf60498" />
+</Solution>

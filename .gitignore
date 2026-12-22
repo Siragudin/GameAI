@@ -1,0 +1,20 @@
+﻿# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.obj
+*.pch
+*.ipch
+*.tlog
+*.log
+*.exe
+*.dll
+*.lib
+
+# OpenCode
+.opencode/
